@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1797686807758,"sparkVersion":"3.5.1","uid":"StringIndexer_fd49da30df5d","paramMap":{"inputCol":"famsize","outputCol":"famsize_index","handleInvalid":"keep"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_fd49da30df5d__output","stringOrderType":"frequencyDesc"}}
