@@ -1,0 +1,7 @@
+{
+    "data": "validated",
+    "spark_sql": "validated",
+    "machine_learning": "validated",
+    "streaming": "validated",
+    "workflow_status": "success"
+}

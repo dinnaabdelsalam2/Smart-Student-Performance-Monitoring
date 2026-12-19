@@ -1,0 +1,193 @@
+2026-12-19T14:40:11.086480Z [info     ] DAG bundles loaded: dags-folder, example_dags, apache-airflow-providers-common-sql-example-dags, apache-airflow-providers-standard-example-dags [airflow.dag_processing.bundles.manager.DagBundlesManager] loc=manager.py:344
+2026-12-19T14:40:11.096340Z [info     ] Filling up the DagBag from /content/airflow/dags [airflow.dag_processing.dagbag.BundleDagBag] loc=dagbag.py:583
+2026-12-19T14:40:11.166863Z [info     ] Bulk-writing dags to db        [airflow.serialization.definitions.dag] count=2 loc=dag.py:247
+2026-12-19T14:40:11.181519Z [info     ] Creating ORM DAG for integrated_student_pipeline [airflow.dag_processing.collection] loc=collection.py:104
+2026-12-19T14:40:11.186263Z [info     ] get next_dagrun_info_v2        [airflow.serialization.definitions.dag] last_automated_run_info=None loc=dag.py:491 next_info=None
+2026-12-19T14:40:11.186525Z [info     ] setting next dagrun info       [airflow.models.dag] loc=dag.py:901 next_dagrun=None next_dagrun_create_after=None next_dagrun_data_interval_end=None next_dagrun_data_interval_start=None next_dagrun_partition_date=None next_dagrun_partition_key=None
+2026-12-19T14:40:11.202557Z [info     ] get next_dagrun_info_v2        [airflow.serialization.definitions.dag] last_automated_run_info=None loc=dag.py:491 next_info=DagRunInfo(run_after=DateTime(2026, 12, 19, 0, 0, 0, tzinfo=Timezone('UTC')), data_interval=DataInterval(start=DateTime(2026, 12, 19, 0, 0, 0, tzinfo=Timezone('UTC')), end=DateTime(2026, 12, 19, 0, 0, 0, tzinfo=Timezone('UTC'))), partition_date=None, partition_key=None)
+2026-12-19T14:40:11.202862Z [info     ] setting next dagrun info       [airflow.models.dag] loc=dag.py:901 next_dagrun='2026-12-19 00:00:00+00:00' next_dagrun_create_after='2026-12-19 00:00:00+00:00' next_dagrun_data_interval_end='2026-12-19 00:00:00+00:00' next_dagrun_data_interval_start='2026-12-19 00:00:00+00:00' next_dagrun_partition_date=None next_dagrun_partition_key=None
+2026-12-19T14:40:11.721543Z [info     ] DAG bundles loaded: dags-folder, example_dags, apache-airflow-providers-common-sql-example-dags, apache-airflow-providers-standard-example-dags [airflow.dag_processing.bundles.manager.DagBundlesManager] loc=manager.py:344
+2026-12-19T14:40:11.727597Z [info     ] Filling up the DagBag from /content/airflow/dags [airflow.dag_processing.dagbag.BundleDagBag] loc=dagbag.py:583
+2026-12-19T14:40:11.743953Z [info     ] Bulk-writing dags to db        [airflow.serialization.definitions.dag] count=2 loc=dag.py:247
+2026-12-19T14:40:11.749486Z [info     ] get next_dagrun_info_v2        [airflow.serialization.definitions.dag] last_automated_run_info=None loc=dag.py:491 next_info=None
+2026-12-19T14:40:11.749703Z [info     ] setting next dagrun info       [airflow.models.dag] loc=dag.py:901 next_dagrun=None next_dagrun_create_after=None next_dagrun_data_interval_end=None next_dagrun_data_interval_start=None next_dagrun_partition_date=None next_dagrun_partition_key=None
+2026-12-19T14:40:11.764796Z [info     ] get next_dagrun_info_v2        [airflow.serialization.definitions.dag] last_automated_run_info=None loc=dag.py:491 next_info=DagRunInfo(run_after=DateTime(2026, 12, 19, 0, 0, 0, tzinfo=Timezone('UTC')), data_interval=DataInterval(start=DateTime(2026, 12, 19, 0, 0, 0, tzinfo=Timezone('UTC')), end=DateTime(2026, 12, 19, 0, 0, 0, tzinfo=Timezone('UTC'))), partition_date=None, partition_key=None)
+2026-12-19T14:40:11.765132Z [info     ] setting next dagrun info       [airflow.models.dag] loc=dag.py:901 next_dagrun='2026-12-19 00:00:00+00:00' next_dagrun_create_after='2026-12-19 00:00:00+00:00' next_dagrun_data_interval_end='2026-12-19 00:00:00+00:00' next_dagrun_data_interval_start='2026-12-19 00:00:00+00:00' next_dagrun_partition_date=None next_dagrun_partition_key=None
+2026-12-19T14:40:11.797333Z [info     ] creating dag run               [airflow.serialization.definitions.dag] loc=dag.py:655 logical_date=DateTime(2025, 1, 1, 0, 0, 0, tzinfo=Timezone('UTC')) partition_key=None run_after=DateTime(2026, 12, 19, 14, 40, 11, 721286, tzinfo=Timezone('UTC')) run_id=manual__2026-12-19T14:40:11.721286+00:00
+2026-12-19T14:40:11.812263Z [info     ] Created dag run.               [airflow.models.dagrun] dagrun=<DagRun integrated_student_pipeline @ 2025-01-01 00:00:00+00:00: manual__2026-12-19T14:40:11.721286+00:00, state:running, queued_at: None. run_type: manual> loc=dagrun.py:3132
+2026-12-19T14:40:11.917352Z [info     ] [DAG TEST] starting task_id=spark_sql_analysis map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1544
+2026-12-19T14:40:11.917963Z [info     ] [DAG TEST] running task <TaskInstance: integrated_student_pipeline.spark_sql_analysis manual__2026-12-19T14:40:11.721286+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a28ebf-0024-7721-aa01-9ac3ba103ff7> [airflow.sdk.definitions.dag] loc=dag.py:1547
+2026-12-19T14:40:18.045294Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a28ebf-03b6-7483-b2c2-49e05736fc63 hostname=1888dc9acdca loc=task_instances.py:270 previous_state=queued ti_id=01a28ebf-0024-7721-aa01-9ac3ba103ff7
+2026-12-19T14:40:18.050602Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a28ebf-03b6-7483-b2c2-49e05736fc63 loc=task_instances.py:307 rows_affected=1 ti_id=01a28ebf-0024-7721-aa01-9ac3ba103ff7
+2026-12-19T14:40:18.124504Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a28ebf-18c1-7a29-a167-a6437884c874 field_count=3 loc=task_instances.py:1366 ti_id=01a28ebf-0024-7721-aa01-9ac3ba103ff7
+Task instance is in running state
+ Previous state of the Task instance: TaskInstanceState.QUEUED
+Current task name:spark_sql_analysis
+Dag name:integrated_student_pipeline
+2026-12-19T14:40:18.155698Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2443
+2026-12-19T14:40:18.156668Z [info     ] Tmp dir root location: /tmp    [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:78
+2026-12-19T14:40:18.157127Z [info     ] Running command: ['/usr/bin/bash', '-c', '/usr/bin/python3 /content/Smart_Student_Performance/scripts/spark_sql_task.py'] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:80
+2026-12-19T14:40:18.157786Z [info     ] Output:                        [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:92
+2026-12-19T14:40:18.440334Z [info     ] [0.001s][warning][os,container] Cgroup memory controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:18.440589Z [info     ] [0.001s][warning][os,container] Cgroup cpu controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:18.875912Z [info     ] [0.001s][warning][os,container] Cgroup memory controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:18.876162Z [info     ] [0.001s][warning][os,container] Cgroup cpu controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:19.026020Z [info     ] WARNING: Using incubator modules: jdk.incubator.vector [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:22.403923Z [info     ] Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:22.404217Z [info     ] Setting default log level to "WARN". [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:22.404337Z [info     ] To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel). [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:23.243728Z [info     ] 26/12/19 14:40:23 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:36.642466Z [info     ] 
+[Stage 0:>                                                          (0 + 1) / 1]
+
+                                                                                
+26/12/19 14:40:36 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'. [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:39.982113Z [info     ] +----------+--------------+    [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:39.982917Z [info     ] |risk_level|total_students|    [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:39.983141Z [info     ] +----------+--------------+    [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:39.983876Z [info     ] |      High|           130|    [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:39.984047Z [info     ] |       Low|           100|    [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:39.984162Z [info     ] |    Medium|           165|    [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:39.984264Z [info     ] +----------+--------------+    [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:39.984358Z [info     ]                                [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:39.984451Z [info     ] Spark SQL task completed successfully! [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:40.459737Z [info     ] Command exited with return code 0 [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:115
+2026-12-19T14:40:40.460378Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1681
+2026-12-19T14:40:40.460716Z [info     ] Pushing xcom                   [task] loc=task_runner.py:2491 ti=RuntimeTaskInstance(id=UUID('01a28ebf-0024-7721-aa01-9ac3ba103ff7'), task_id='spark_sql_analysis', dag_id='integrated_student_pipeline', run_id='manual__2026-12-19T14:40:11.721286+00:00', try_number=1, dag_version_id=UUID('01a28ebe-ffb0-7f57-9e59-a413881df73c'), map_index=-1, region_id=UUID('00000000-0000-0000-0000-000000000000'), region_index=-1, hostname='1888dc9acdca', context_carrier=None, queue='default', task=<Task(BashOperator): spark_sql_analysis>, max_tries=0, start_date=datetime.datetime(2026, 12, 19, 14, 40, 12, 724240, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, sentry_integration='')
+2026-12-19T14:40:40.633348Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a28ebf-702e-72b9-ae22-6733e82c4ca0 loc=task_instances.py:723 new_state=success rows_affected=1 ti_id=01a28ebf-0024-7721-aa01-9ac3ba103ff7
+Task instance in success state
+ Previous state of the Task instance: TaskInstanceState.RUNNING
+Task operator:<Task(BashOperator): spark_sql_analysis>
+2026-12-19T14:40:40.655865Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2593
+2026-12-19T14:40:40.670924Z [info     ] [DAG TEST] end task task_id=spark_sql_analysis map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1615
+2026-12-19T14:40:40.691885Z [info     ] [DAG TEST] starting task_id=spark_ml_prediction map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1544
+2026-12-19T14:40:40.694974Z [info     ] [DAG TEST] running task <TaskInstance: integrated_student_pipeline.spark_ml_prediction manual__2026-12-19T14:40:11.721286+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a28ebf-0025-77c2-98e4-c34f95780984> [airflow.sdk.definitions.dag] loc=dag.py:1547
+2026-12-19T14:40:40.725540Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a28ebf-7103-7ad1-a159-7ddaa2816637 hostname=1888dc9acdca loc=task_instances.py:270 previous_state=queued ti_id=01a28ebf-0025-77c2-98e4-c34f95780984
+2026-12-19T14:40:40.727221Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a28ebf-7103-7ad1-a159-7ddaa2816637 loc=task_instances.py:307 rows_affected=1 ti_id=01a28ebf-0025-77c2-98e4-c34f95780984
+2026-12-19T14:40:40.755706Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a28ebf-712b-7241-bab6-039c882b38f4 field_count=3 loc=task_instances.py:1366 ti_id=01a28ebf-0025-77c2-98e4-c34f95780984
+Task instance is in running state
+ Previous state of the Task instance: TaskInstanceState.QUEUED
+Current task name:spark_ml_prediction
+Dag name:integrated_student_pipeline
+2026-12-19T14:40:40.767125Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2443
+2026-12-19T14:40:40.767727Z [info     ] Tmp dir root location: /tmp    [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:78
+2026-12-19T14:40:40.768163Z [info     ] Running command: ['/usr/bin/bash', '-c', '/usr/bin/python3 /content/Smart_Student_Performance/scripts/spark_ml_task.py'] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:80
+2026-12-19T14:40:40.768866Z [info     ] Output:                        [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:92
+2026-12-19T14:40:41.594376Z [info     ] [0.001s][warning][os,container] Cgroup memory controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:41.594637Z [info     ] [0.001s][warning][os,container] Cgroup cpu controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:41.847614Z [info     ] [0.001s][warning][os,container] Cgroup memory controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:41.847904Z [info     ] [0.001s][warning][os,container] Cgroup cpu controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:41.937914Z [info     ] WARNING: Using incubator modules: jdk.incubator.vector [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:44.319923Z [info     ] Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:44.320204Z [info     ] Setting default log level to "WARN". [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:44.320325Z [info     ] To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel). [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:40:44.797763Z [info     ] 26/12/19 14:40:44 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:18.360412Z [info     ] 
+[Stage 0:>                                                          (0 + 1) / 1]
+
+                                                                                
+
+[Stage 6:>                                                          (0 + 1) / 1]
+
+                                                                                
+26/12/19 14:41:18 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'. [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.041116Z [info     ] 
+[Stage 83:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 84:>                                                         (0 + 1) / 1]
+
+                                                                                
++----------+----------+--------------+ [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.041531Z [info     ] |student_id|prediction|predicted_risk| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.041724Z [info     ] +----------+----------+--------------+ [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.041924Z [info     ] |         0|       1.0|          High| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.042077Z [info     ] |         1|       1.0|          High| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.042219Z [info     ] |         2|       0.0|        Medium| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.042729Z [info     ] |         3|       0.0|        Medium| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.043767Z [info     ] |         4|       0.0|        Medium| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.043957Z [info     ] |         5|       2.0|           Low| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.044073Z [info     ] |         6|       2.0|           Low| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.044175Z [info     ] |         7|       0.0|        Medium| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.044273Z [info     ] |         8|       1.0|          High| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.044370Z [info     ] |         9|       0.0|        Medium| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.044461Z [info     ] +----------+----------+--------------+ [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.044560Z [info     ] only showing top 10 rows       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.044675Z [info     ] Machine Learning task completed successfully! [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:22.572378Z [info     ] Command exited with return code 0 [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:115
+2026-12-19T14:41:22.573093Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1681
+2026-12-19T14:41:22.573416Z [info     ] Pushing xcom                   [task] loc=task_runner.py:2491 ti=RuntimeTaskInstance(id=UUID('01a28ebf-0025-77c2-98e4-c34f95780984'), task_id='spark_ml_prediction', dag_id='integrated_student_pipeline', run_id='manual__2026-12-19T14:40:11.721286+00:00', try_number=1, dag_version_id=UUID('01a28ebe-ffb0-7f57-9e59-a413881df73c'), map_index=-1, region_id=UUID('00000000-0000-0000-0000-000000000000'), region_index=-1, hostname='1888dc9acdca', context_carrier=None, queue='default', task=<Task(BashOperator): spark_ml_prediction>, max_tries=0, start_date=datetime.datetime(2026, 12, 19, 14, 40, 40, 707090, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, sentry_integration='')
+2026-12-19T14:41:22.609504Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a28ec0-14a6-7cc4-a208-58a7c57054e3 loc=task_instances.py:723 new_state=success rows_affected=1 ti_id=01a28ebf-0025-77c2-98e4-c34f95780984
+Task instance in success state
+ Previous state of the Task instance: TaskInstanceState.RUNNING
+Task operator:<Task(BashOperator): spark_ml_prediction>
+2026-12-19T14:41:22.618158Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2593
+2026-12-19T14:41:22.626573Z [info     ] [DAG TEST] end task task_id=spark_ml_prediction map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1615
+2026-12-19T14:41:22.636116Z [info     ] [DAG TEST] starting task_id=spark_structured_streaming map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1544
+2026-12-19T14:41:22.636329Z [info     ] [DAG TEST] running task <TaskInstance: integrated_student_pipeline.spark_structured_streaming manual__2026-12-19T14:40:11.721286+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a28ebf-0026-7312-a1ee-c6ba3b953e94> [airflow.sdk.definitions.dag] loc=dag.py:1547
+2026-12-19T14:41:22.653795Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a28ec0-14d1-7e9d-972b-4571404a945a hostname=1888dc9acdca loc=task_instances.py:270 previous_state=queued ti_id=01a28ebf-0026-7312-a1ee-c6ba3b953e94
+2026-12-19T14:41:22.655558Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a28ec0-14d1-7e9d-972b-4571404a945a loc=task_instances.py:307 rows_affected=1 ti_id=01a28ebf-0026-7312-a1ee-c6ba3b953e94
+2026-12-19T14:41:22.685172Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a28ec0-14f4-77c5-b8be-ccbd70386951 field_count=3 loc=task_instances.py:1366 ti_id=01a28ebf-0026-7312-a1ee-c6ba3b953e94
+Task instance is in running state
+ Previous state of the Task instance: TaskInstanceState.QUEUED
+Current task name:spark_structured_streaming
+Dag name:integrated_student_pipeline
+2026-12-19T14:41:22.696768Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2443
+2026-12-19T14:41:22.697444Z [info     ] Tmp dir root location: /tmp    [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:78
+2026-12-19T14:41:22.697786Z [info     ] Running command: ['/usr/bin/bash', '-c', '/usr/bin/python3 /content/Smart_Student_Performance/scripts/spark_streaming_task.py'] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:80
+2026-12-19T14:41:22.698438Z [info     ] Output:                        [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:92
+2026-12-19T14:41:23.506263Z [info     ] [0.001s][warning][os,container] Cgroup memory controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:23.506523Z [info     ] [0.001s][warning][os,container] Cgroup cpu controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:23.746421Z [info     ] [0.001s][warning][os,container] Cgroup memory controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:23.746685Z [info     ] [0.001s][warning][os,container] Cgroup cpu controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:23.840127Z [info     ] WARNING: Using incubator modules: jdk.incubator.vector [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:26.199872Z [info     ] Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:26.202732Z [info     ] Setting default log level to "WARN". [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:26.202990Z [info     ] To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel). [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:41:26.643858Z [info     ] 26/12/19 14:41:26 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:00.533850Z [info     ] 
+[Stage 0:>                                                          (0 + 1) / 1]
+
+                                                                                
+
+[Stage 3:>                                                          (0 + 1) / 1]
+
+                                                                                
+26/12/19 14:42:00 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled. [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:00.828764Z [info     ] 26/12/19 14:42:00 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'. [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.985555Z [info     ] 
+[Stage 82:>                                                         (0 + 1) / 1]
+
+                                                                                
++------+---+---------+--------+----------+--------------+--------------------+ [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.985802Z [info     ] |school|age|studytime|absences|prediction|predicted_risk|     prediction_time| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.985959Z [info     ] +------+---+---------+--------+----------+--------------+--------------------+ [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.986074Z [info     ] |    GP| 18|        2|       6|       1.0|          High|2026-12-19 14:42:...| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.986168Z [info     ] |    GP| 17|        2|       4|       1.0|          High|2026-12-19 14:42:...| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.987066Z [info     ] |    GP| 15|        2|      10|       1.0|          High|2026-12-19 14:42:...| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.987185Z [info     ] |    GP| 15|        3|       2|       2.0|           Low|2026-12-19 14:42:...| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.987274Z [info     ] |    GP| 16|        2|       4|       0.0|        Medium|2026-12-19 14:42:...| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.987356Z [info     ] |    GP| 15|        2|       0|       1.0|          High|2026-12-19 14:42:...| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.987458Z [info     ] |    GP| 15|        3|       4|       0.0|        Medium|2026-12-19 14:42:...| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.987591Z [info     ] |    GP| 15|        1|       2|       2.0|           Low|2026-12-19 14:42:...| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.987676Z [info     ] |    GP| 15|        2|       2|       0.0|        Medium|2026-12-19 14:42:...| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.987769Z [info     ] |    GP| 15|        3|       0|       2.0|           Low|2026-12-19 14:42:...| [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.988862Z [info     ] +------+---+---------+--------+----------+--------------+--------------------+ [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.989021Z [info     ] only showing top 10 rows       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.989149Z [info     ] Total Predictions: 15          [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:07.989338Z [info     ] Streaming task completed successfully! [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-12-19T14:42:08.541450Z [info     ] Command exited with return code 0 [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:115
+2026-12-19T14:42:08.542185Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1681
+2026-12-19T14:42:08.542494Z [info     ] Pushing xcom                   [task] loc=task_runner.py:2491 ti=RuntimeTaskInstance(id=UUID('01a28ebf-0026-7312-a1ee-c6ba3b953e94'), task_id='spark_structured_streaming', dag_id='integrated_student_pipeline', run_id='manual__2026-12-19T14:40:11.721286+00:00', try_number=1, dag_version_id=UUID('01a28ebe-ffb0-7f57-9e59-a413881df73c'), map_index=-1, region_id=UUID('00000000-0000-0000-0000-000000000000'), region_index=-1, hostname='1888dc9acdca', context_carrier=None, queue='default', task=<Task(BashOperator): spark_structured_streaming>, max_tries=0, start_date=datetime.datetime(2026, 12, 19, 14, 41, 22, 641071, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, sentry_integration='')
+2026-12-19T14:42:08.581029Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a28ec0-c839-7d36-b34c-788d84fe092c loc=task_instances.py:723 new_state=success rows_affected=1 ti_id=01a28ebf-0026-7312-a1ee-c6ba3b953e94
+Task instance in success state
+ Previous state of the Task instance: TaskInstanceState.RUNNING
+Task operator:<Task(BashOperator): spark_structured_streaming>
+2026-12-19T14:42:08.590365Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2593
+2026-12-19T14:42:08.599670Z [info     ] [DAG TEST] end task task_id=spark_structured_streaming map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1615
+2026-12-19T14:42:08.602340Z [info     ] Marking run <DagRun integrated_student_pipeline @ 2025-01-01 00:00:00+00:00: manual__2026-12-19T14:40:11.721286+00:00, state:running, queued_at: None. run_type: manual> successful [airflow.models.dagrun.DagRun] loc=dagrun.py:1412
+Dag run in success state
+Dag run start:2026-12-19 14:40:11.795102+00:00 end:2026-12-19 14:42:08.602500+00:00
+2026-12-19T14:42:08.603454Z [info     ] DagRun Finished: dag_id=integrated_student_pipeline, logical_date=2025-01-01 00:00:00+00:00, run_id=manual__2026-12-19T14:40:11.721286+00:00, run_start_date=2026-12-19 14:40:11.795102+00:00, run_end_date=2026-12-19 14:42:08.602500+00:00, run_duration=116.807398, state=success, run_type=manual, data_interval_start=2025-01-01 00:00:00+00:00, data_interval_end=2025-01-01 00:00:00+00:00, partition_key=None, [airflow.models.dagrun.DagRun] loc=dagrun.py:1473
+
